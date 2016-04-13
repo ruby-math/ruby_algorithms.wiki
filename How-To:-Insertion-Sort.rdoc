@@ -1,5 +1,4 @@
-= Insertion Sort
-== Important Characteristics
+== Important Characteristics Of Insertion Sort
 1. It has one of the simplest implementations
 2. It is efficient for smaller data sets, but very inefficient for larger list
 3. Insertion Sort is adaptive, that means it reduces its total number of steps if given a partially sorted list, hence it increases its efficiency
